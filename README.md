@@ -91,6 +91,7 @@ A key cost driver is the amount of input tokens (user prompt + context) and outp
 ### Tools & frameworks 
 * [LLMLingua](https://github.com/microsoft/LLMLingua) Prompt compression tool from Microsoft that reduces input token count by summarizing or rewriting prompts with minimal quality loss.
 * [ShortGPT](https://github.com/RayVentura/ShortGPT) – Experimental AI framework for automating short/video content creation via LLM‑driven scripts, voiceovers, captions, and token‑efficient prompting.
+* [Token Counter, API Cost & AI Context Analyzer](https://www.aiandia.com/en/applications/compteur-tokens-ia/) – Browser-based token counter, context window tracker, and LLM API cost comparison tool.
 ### Blog posts & courses
 * [General Tips for Designing Prompts | Prompt Engineering Guide](https://www.promptingguide.ai/introduction/tips)
 * :speaking_head: call-for-contributions :speaking_head: 
